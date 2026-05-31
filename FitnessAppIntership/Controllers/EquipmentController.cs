@@ -26,7 +26,7 @@ namespace FitnessAppIntership.Controllers
 
         public IActionResult Details(Guid? id)
         {
-            if (id == null || _service.ExistsEquipment(id.Value))
+            if (id == null || !_service.ExistsEquipment(id.Value))
             {
                 return NotFound();
             }
@@ -71,6 +71,26 @@ namespace FitnessAppIntership.Controllers
                 return RedirectToAction(nameof(Index));
             }
             return View(model);
+        }
+
+        public IActionResult Repair(Guid? id)
+        {
+            if (id == null || !_service.ExistsEquipment(id.Value))
+                return NotFound();
+            ViewData["EquipmentId"] = id;
+            return View();
+        }
+
+        [HttpPost]
+        public IActionResult Repair(RepairViewModel model)
+        {
+            _service.RegisterRepairOrMaintenance(new()
+            {
+                Equipment = _service.GetEquipment(model.EquipmentId),
+                Date = model.Date,
+                Description = model.Description
+            });
+            return RedirectToAction(nameof(Index));
         }
     }
 }

@@ -1,15 +1,28 @@
-﻿using FitnessAppIntership.Data.Entities;
+﻿#nullable disable
+using FitnessAppIntership.Data.Entities;
+using System.ComponentModel;
 
 namespace FitnessAppIntership.Models
 {
     public class StatisticsViewModel
     {
-        public double IncomeForPeriod { get; set; }
-        public List<double> IncomeOfSubscriptionTypes { get; set; } = [];
-        public List<double> IncomeOfUsers { get; set; } = [];
+        [DisplayName("Income for period")]
+        public decimal IncomeForPeriod { get; set; }
+        [DisplayName("Income by subscription types")]
+        public IEnumerable<KeyValuePair<SubscriptionTypeEntity, decimal>> IncomeOfSubscriptionTypes { get; set; }
+        [DisplayName("Income by users")]
+        public IEnumerable<KeyValuePair<AccountEntity, decimal>> IncomeOfUsers { get; set; }
+        [DisplayName("Active members count")]
         public int ActiveMembersCount { get; set; }
-        public List<MemberEntity> MembersInPeriod { get; set; } = [];
-        public List<SubscriptionEntity> SubscriptionsExpiringIn7Days { get; set; } = [];
-        public List<SubscriptionEntity> SubscriptionsExpiringIn30Days { get; set; } = [];
+        [DisplayName("Registered members for period")]
+        public IEnumerable<MemberEntity> MembersInPeriod { get; set; }
+        [DisplayName("Subscriptions expiring in 7 days")]
+        public IEnumerable<SubscriptionEntity> SubscriptionsExpiringIn7Days { get; set; }
+        [DisplayName("Subscriptions expiring in 30 days")]
+        public IEnumerable<SubscriptionEntity> SubscriptionsExpiringIn30Days { get; set; }
+        [DisplayName("Start date")]
+        public DateTime StartDate { get; set; } = DateTime.Now;
+        [DisplayName("End date")]
+        public DateTime EndDate { get; set; } = DateTime.Now;
     }
 }

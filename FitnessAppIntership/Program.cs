@@ -24,7 +24,6 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<IHallService, HallService>();
 //builder.Services.AddScoped<IMemberListService, MemberListService>();
 //builder.Services.AddScoped<IMemberService, MemberService>();
-//builder.Services.AddScoped<IStatisticsService, StatisticsService>();
 //builder.Services.AddScoped<ISubscriptionService, SubscriptionService>();
 //builder.Services.AddScoped<ISubscriptionTypeService, SubscriptionTypeService>();
 //builder.Services.AddScoped<ITrainingService, TrainingService>();
