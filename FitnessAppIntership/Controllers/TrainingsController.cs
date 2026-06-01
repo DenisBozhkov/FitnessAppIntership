@@ -11,11 +11,13 @@ namespace FitnessAppIntership.Controllers
     public class TrainingsController : Controller
     {
         private readonly ITrainingService _service;
+        private readonly IMemberService _memberService;
         private readonly IMapper<TrainingViewModel, TrainingEntity> _mapper;
 
-        public TrainingsController(ITrainingService service, IMapper<TrainingViewModel, TrainingEntity> mapper)
+        public TrainingsController(ITrainingService service, IMemberService memberService, IMapper<TrainingViewModel, TrainingEntity> mapper)
         {
             _service = service;
+            _memberService = memberService;
             _mapper = mapper;
         }
 
@@ -54,6 +56,21 @@ namespace FitnessAppIntership.Controllers
                 return RedirectToAction(nameof(Index));
             }
             return View(model);
+        }
+
+        [HttpPost]
+        public IActionResult Enroll(Guid id, Guid memberId)
+        {
+            if (!_memberService.HasMemberActiveSubscription(memberId))
+                return View(id);
+            _service.EnrollMemberOnTraining(memberId, id);
+            return RedirectToAction(nameof(Details), new { id });
+        }
+
+        public IActionResult Disenroll(Guid id, Guid memberId)
+        {
+            _service.DisenrollMemberFromTraining(memberId, id);
+            return RedirectToAction(nameof(Details), new { id });
         }
     }
 }

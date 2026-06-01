@@ -1,6 +1,7 @@
 ﻿@using FitnessAppIntership.Services.Interfaces
 @model FitnessAppIntership.Data.Entities.TrainingEntity
 @inject ISubscriptionService service
+@inject IMemberListService mService
 
 @{
     ViewData["Title"] = "Details";
@@ -38,6 +39,25 @@
             @Html.DisplayFor(model => model.Hall.Name)
         </dd>
     </dl>
+    <hr />
+    @if (Model.Members.Count == Model.Type.MaximumParticipantsCount)
+    {
+        <div>Cannot enroll additional members - the group is already full.</div>
+    }
+    else
+    {
+        <form asp-action="Enroll" asp-route-id="@Model.Id" method="post">
+            <select id="MemberId" name="memberId">
+                @foreach(var member in mService.ListAllMembers().Except(Model.Members))
+                {
+                    <option value="@member.Id">
+                        @string.Format("{0} {1} {2}", member.FirstName, member.SecondName, member.LastName)
+                    </option>
+                }
+            </select> |
+            <input type="submit" value="Enroll member" />
+        </form>
+    }
     <table class="table">
     <thead>
         <tr>
@@ -54,6 +74,8 @@
                 @string.Format("{0} {1} {2}", item.FirstName, item.SecondName, item.LastName)
             </td>
             <td>
+                <a asp-controller="Members" asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Disenroll" asp-route-id="@Model.Id" asp-route-memberId="@item.Id">Disenroll</a>
             </td>
         </tr>
 }

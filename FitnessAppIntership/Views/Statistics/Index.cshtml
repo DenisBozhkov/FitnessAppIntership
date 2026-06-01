@@ -149,8 +149,14 @@
             <input type="submit" value="Select period" />
         </form>
         <div>
-            @Html.DisplayNameFor(model => model.IncomeForPeriod):
-            <strong>@Html.DisplayFor(model => model.IncomeForPeriod)</strong>
+            <dl class="row">
+                <dt class="col-sm-2">
+                    @Html.DisplayNameFor(model => model.IncomeForPeriod)
+                </dt>
+                <dd class="col-sm-10">
+                    @Html.DisplayFor(model => model.IncomeForPeriod)
+                </dd>
+            </dl>
             <hr />
             <strong>@Html.DisplayNameFor(model => model.MembersInPeriod)</strong>
             <table class="table">
@@ -173,5 +179,72 @@
                 </tbody>
             </table>
         </div>
+    </details>
+    <details>
+        <summary>Training statistics</summary>
+        <dl class="row">
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.AverageMembers)
+            </dt>
+            <dd class="col-sm-10">
+                @Html.DisplayFor(model => model.AverageMembers)
+            </dd>
+        </dl>
+        <hr />
+        <div style="display:flex;column-gap:2em">
+            <div>
+                <strong>Coach workload</strong>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Coach</th>
+                            <th>Total trinings</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.CoachWorkload)
+                        {
+                            <tr>
+                                <td>
+                                    @string.Format("{0} {1} {2}", item.Key.FirstName, item.Key.SecondName, item.Key.LastName)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(t => item.Value)
+                                </td>
+                                <td>
+                                    <a asp-controller="Coaches" asp-action="Details" asp-route-id="@item.Key.Id">Details</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <strong>Most popular training types</strong>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Training type</th>
+                            <th>Total enrolled members</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.MostPopularTrainings)
+                        {
+                            <tr>
+                                <td>
+                                    @Html.DisplayFor(t => item.Key.Name)
+                                </td>
+                                <td>
+                                    @Html.DisplayFor(t => item.Value)
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
     </details>
 </div>

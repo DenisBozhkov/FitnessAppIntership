@@ -1,6 +1,7 @@
 ﻿#nullable disable
 using FitnessAppIntership.Data.Entities;
 using System.ComponentModel;
+using System.Diagnostics.Contracts;
 
 namespace FitnessAppIntership.Models
 {
@@ -24,5 +25,11 @@ namespace FitnessAppIntership.Models
         public DateTime StartDate { get; set; } = DateTime.Now;
         [DisplayName("End date")]
         public DateTime EndDate { get; set; } = DateTime.Now;
+        [DisplayName("Most popular trainig types")]
+        public IEnumerable<KeyValuePair<TrainingTypeEntity, int>> MostPopularTrainings { get; set; }
+        [DisplayName("Average enrolled members per training")]
+        public decimal AverageMembers { get; set; }
+        [DisplayName("Coach workload")]
+        public IEnumerable<KeyValuePair<CoachEntity, int>> CoachWorkload { get; set; }
     }
 }

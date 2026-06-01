@@ -1,0 +1,11 @@
+﻿@model Guid
+
+@{
+    ViewData["Title"] = "Cannot enroll member to training";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<h3>The member does not have active subscription!</h3>
+<a asp-action="Details" asp-route-id="@Model">Back to training details</a>
