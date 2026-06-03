@@ -26,17 +26,22 @@ namespace FitnessAppIntership.Controllers
             _env = env;
         }
 
-        public IActionResult Index(int page = 1, 
-            FilterType searchAndFilterType = FilterType.None,
-            string filterToken="")
+        public IActionResult Index(MemberListViewModel? model = null)
         {
-            _memberListService.EntitiesPerPage = 20;
-            _memberListService.FilterToken = filterToken;
-            _memberListService.FilterType = searchAndFilterType;
-            _memberListService.Page = page;
-            var members = _memberListService.ListAllMembers().ToList();
-            members.ForEach(x => x.Subscriptions = _subscriptionService.GetMemberSubscriptionHistory(x.Id).ToList());
-            return View(members);
+            if (model == null)
+                model = new MemberListViewModel();
+            _memberListService.EntitiesPerPage = int.MaxValue;
+            _memberListService.FilterToken = model.FilterToken ?? string.Empty;
+            _memberListService.FilterType = model.FilterType;
+            _memberListService.ActiveFilter = model.ActiveFilter;
+            _memberListService.GenderFilter = model.GenderFilter;
+            _memberListService.Page = 1;
+            model.TotalPages = (int)Math.Ceiling(_memberListService.ListAllMembers().Count / (double)model.EntitiesPerPage);
+            _memberListService.EntitiesPerPage = model.EntitiesPerPage;
+            _memberListService.Page = model.Page;
+            model.Members = _memberListService.ListAllMembers().ToList();
+            model.Members.ForEach(x => x.Subscriptions = _subscriptionService.GetMemberSubscriptionHistory(x.Id).ToList());
+            return View(model);
         }
 
         public IActionResult Details(Guid? id, MemberViewModel? model)

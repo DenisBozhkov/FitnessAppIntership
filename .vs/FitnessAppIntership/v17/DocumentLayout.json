@@ -3,36 +3,28 @@
   "WorkspaceRootPath": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\services\\memberlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\services\\memberlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\services\\interfaces\\imemberlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\services\\interfaces\\imemberlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\views\\members\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\models\\memberlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\models\\memberlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\views\\account\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\areas\\identity\\pages\\account\\manage\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\areas\\identity\\pages\\account\\manage\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\areas\\identity\\pages\\account\\manage\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\areas\\identity\\pages\\account\\manage\\email.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\areas\\identity\\pages\\account\\manage\\email.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|d:\\_acer\\downloads\\project\\fitnessappintership\\fitnessappintership\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5639FD7D-8C34-41ED-A15F-C76DDAE13FD9}|FitnessAppIntership\\FitnessAppIntership.csproj|solutionrelative:fitnessappintership\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,116 +34,90 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Program.cs",
               "RelativeDocumentMoniker": "FitnessAppIntership\\Program.cs",
               "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Program.cs",
               "RelativeToolTip": "FitnessAppIntership\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-28T12:59:40.101Z",
               "IsPinned": true,
               "EditorCaption": ""
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Account\\Edit.cshtml",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Views\\Account\\Edit.cshtml",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Account\\Edit.cshtml",
-              "RelativeToolTip": "FitnessAppIntership\\Views\\Account\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-01T14:10:25.013Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
-              "RelativeToolTip": "FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAwA8AAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-01T14:09:12.502Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
-              "RelativeToolTip": "FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T14:09:12.265Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Email.cshtml",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
-              "RelativeToolTip": "FitnessAppIntership\\Areas\\Identity\\Pages\\Account\\Manage\\Email.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-01T14:07:07.71Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ResetPassword.cshtml",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Account\\ResetPassword.cshtml",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Views\\Account\\ResetPassword.cshtml",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Account\\ResetPassword.cshtml",
-              "RelativeToolTip": "FitnessAppIntership\\Views\\Account\\ResetPassword.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-01T13:52:21.215Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Controllers\\AccountController.cs",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "FitnessAppIntership\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFcAAABBAAAAAAAAAA==",
+              "Title": "IMemberListService.cs",
+              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Services\\Interfaces\\IMemberListService.cs",
+              "RelativeDocumentMoniker": "FitnessAppIntership\\Services\\Interfaces\\IMemberListService.cs",
+              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Services\\Interfaces\\IMemberListService.cs",
+              "RelativeToolTip": "FitnessAppIntership\\Services\\Interfaces\\IMemberListService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIAzwA0AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-01T13:44:25.944Z",
+              "WhenOpened": "2026-06-03T17:06:08.67Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Account\\Index.cshtml",
-              "RelativeDocumentMoniker": "FitnessAppIntership\\Views\\Account\\Index.cshtml",
-              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Account\\Index.cshtml",
-              "RelativeToolTip": "FitnessAppIntership\\Views\\Account\\Index.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-01T13:44:02.01Z",
+              "Title": "MemberListService.cs",
+              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Services\\MemberListService.cs",
+              "RelativeDocumentMoniker": "FitnessAppIntership\\Services\\MemberListService.cs",
+              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Services\\MemberListService.cs",
+              "RelativeToolTip": "FitnessAppIntership\\Services\\MemberListService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIAzwBIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T17:03:56.573Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "FitnessAppIntership\\Controllers\\MembersController.cs",
+              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Controllers\\MembersController.cs",
+              "RelativeToolTip": "FitnessAppIntership\\Controllers\\MembersController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvyQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T17:03:46.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MemberListViewModel.cs",
+              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Models\\MemberListViewModel.cs",
+              "RelativeDocumentMoniker": "FitnessAppIntership\\Models\\MemberListViewModel.cs",
+              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Models\\MemberListViewModel.cs",
+              "RelativeToolTip": "FitnessAppIntership\\Models\\MemberListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T15:52:34.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Members\\Index.cshtml",
+              "RelativeDocumentMoniker": "FitnessAppIntership\\Views\\Members\\Index.cshtml",
+              "ToolTip": "D:\\_ACER\\Downloads\\project\\FitnessAppIntership\\FitnessAppIntership\\Views\\Members\\Index.cshtml",
+              "RelativeToolTip": "FitnessAppIntership\\Views\\Members\\Index.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-03T15:27:01.154Z",
+              "EditorCaption": ""
             }
           ]
         }

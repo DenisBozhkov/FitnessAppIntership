@@ -1,5 +1,7 @@
-﻿@using FitnessAppIntership.Services.Interfaces
-@model IEnumerable<FitnessAppIntership.Data.Entities.MemberEntity>
+﻿@using FitnessAppIntership.Data.Entities
+@using FitnessAppIntership.Services
+@using FitnessAppIntership.Services.Interfaces
+@model MemberListViewModel
 @inject IVisitService service
 
 @{
@@ -12,41 +14,83 @@
 <p>
     <a asp-action="Create">Create New</a>
 </p>
+<form asp-action="Index" method="post">
+    @if (Model.Page > 1)
+    {
+        <label asp-for="Page">Previous page: </label>
+        <input type="submit" asp-for="Page" value="@(Model.Page - 1)" class="carousel-control-prev-icon" />
+    }
+    <input asp-for="FilterToken" type="hidden" />
+    <input asp-for="FilterType" type="hidden" />
+    <input asp-for="EntitiesPerPage" type="hidden" />
+    <input asp-for="ActiveFilter" type="hidden" />
+    <input asp-for="GenderFilter" type="hidden" />
+    @if (Model.Page < Model.TotalPages)
+    {
+        <label asp-for="Page">Next page: </label>
+        <input type="submit" asp-for="Page" value="@(Model.Page + 1)" class="carousel-control-next-icon"/>
+    }
+</form>
+<form asp-action="Index" method="post">
+    <label asp-for="EntitiesPerPage">Entities per page: </label>
+    <input asp-for="EntitiesPerPage" />
+    | <label asp-for="FilterType">Search by: </label>
+    <select asp-for="FilterType">
+        <option value="@FilterType.None">None</option>
+        <option value="@FilterType.ByName">Name</option>
+        <option value="@FilterType.ByPhoneNumber">Phone number</option>
+        <option value="@FilterType.ByEmail">E-mail</option>
+    </select>
+    | <label asp-for="FilterToken">Search token: </label>
+    <input asp-for="FilterToken" /><br />
+    <select asp-for="ActiveFilter">
+        <option value="@null">Active and not active</option>
+        <option value="@true">Only active</option>
+        <option value="@false">Only not active</option>
+    </select>
+    | <select asp-for="GenderFilter">
+        <option value="@null">Males and females</option>
+        <option value="@Gender.Male">Only males</option>
+        <option value="@Gender.Female">Only females</option>
+    </select>
+    | <input type="submit" value="Search and filter" />
+</form>
 <table class="table">
     <thead>
         <tr>
             <th>
-                @Html.DisplayNameFor(model => model.FirstName)
+                @Html.DisplayNameFor(model => new MemberEntity().FirstName)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.SecondName)
+                @Html.DisplayNameFor(model => new MemberEntity().SecondName)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.LastName)
+                @Html.DisplayNameFor(model => new MemberEntity().LastName)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.Email)
+                @Html.DisplayNameFor(model => new MemberEntity().Email)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.Gender)
+                @Html.DisplayNameFor(model => new MemberEntity().Gender)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.PhoneNumber)
+                @Html.DisplayNameFor(model => new MemberEntity().PhoneNumber)
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.JoinDate)
+                @Html.DisplayNameFor(model => new MemberEntity().JoinDate)
             </th>
             <th>
                 Last Visit
             </th>
             <th>
-                @Html.DisplayNameFor(model => model.Active)
+                @Html.DisplayNameFor(model => new MemberEntity().Active)
             </th>
             <th></th>
         </tr>
     </thead>
     <tbody>
-@foreach (var item in Model) {
+@foreach (var item in Model.Members)
+{
         <tr>
             <td>
                 @Html.DisplayFor(modelItem => item.FirstName)
