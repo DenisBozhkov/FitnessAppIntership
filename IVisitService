@@ -1,0 +1,49 @@
+CreateVisit()
+ListVisitsInTimePeriod()
+public async Task CreateVisit(Visit visit)
+{
+    await context.Visits.AddAsync(visit);
+    await context.SaveChangesAsync();
+}
+public async Task<IEnumerable<Visit>> ListVisitsInTimePeriod(
+    DateTime startDate,
+    DateTime endDate)
+{
+    return await context.Visits
+        .Where(v => v.VisitDate >= startDate &&
+                    v.VisitDate <= endDate)
+        .ToListAsync();
+}
+using Microsoft.EntityFrameworkCore;
+
+public class VisitService : IVisitService
+{
+    private readonly ApplicationDbContext context;
+
+    public VisitService(ApplicationDbContext context)
+    {
+        this.context = context;
+    }
+
+    public async Task CreateVisit(Visit visit)
+    {
+        await context.Visits.AddAsync(visit);
+        await context.SaveChangesAsync();
+    }
+
+    public async Task<IEnumerable<Visit>> ListVisitsInTimePeriod(
+        DateTime startDate,
+        DateTime endDate)
+    {
+        return await context.Visits
+            .Where(v => v.VisitDate >= startDate &&
+                        v.VisitDate <= endDate)
+             .OrderByDescending(v => v.VisitTime)
+            .ToListAsync();
+    }
+}
+builder.Services.AddScoped<IVisitService, VisitService>();
+
+git add .
+git commit -m "Add VisitService implementation and register service"
+git push origin main
