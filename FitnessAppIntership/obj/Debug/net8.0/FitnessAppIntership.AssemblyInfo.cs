@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FitnessAppIntership")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+41a48f4ff5b01d4f8a5fd1912d6b4652f1f58dca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+331bcd0224f7438933b3f694f13c7ae2e51a3259")]
 [assembly: System.Reflection.AssemblyProductAttribute("FitnessAppIntership")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FitnessAppIntership")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

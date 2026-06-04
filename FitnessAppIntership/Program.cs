@@ -19,15 +19,15 @@ builder.Services.AddDefaultIdentity<AccountEntity>(options => options.SignIn.Req
     .AddEntityFrameworkStores<ApplicationDbContext>();
 builder.Services.AddControllersWithViews();
 
-builder.Services.AddScoped<ICoachService, CoachService>();
-builder.Services.AddScoped<IEquipmentService, EquipmentService>();
+//builder.Services.AddScoped<ICoachService, CoachService>();
+//builder.Services.AddScoped<IEquipmentService, EquipmentService>();
 builder.Services.AddScoped<IHallService, HallService>();
-builder.Services.AddScoped<IMemberListService, MemberListService>();
-builder.Services.AddScoped<IMemberService, MemberService>();
-builder.Services.AddScoped<ISubscriptionService, SubscriptionService>();
-builder.Services.AddScoped<ISubscriptionTypeService, SubscriptionTypeService>();
-builder.Services.AddScoped<ITrainingService, TrainingService>();
-builder.Services.AddScoped<ITrainingTypeService, TrainingTypeService>();
+//builder.Services.AddScoped<IMemberListService, MemberListService>();
+//builder.Services.AddScoped<IMemberService, MemberService>();
+//builder.Services.AddScoped<ISubscriptionService, SubscriptionService>();
+//builder.Services.AddScoped<ISubscriptionTypeService, SubscriptionTypeService>();
+//builder.Services.AddScoped<ITrainingService, TrainingService>();
+//builder.Services.AddScoped<ITrainingTypeService, TrainingTypeService>();
 builder.Services.AddScoped<IVisitService, VisitService>();
 
 builder.Services.AddScoped<IMapper<SubscriptionViewModel, SubscriptionEntity>, SubscriptionMapper>();
